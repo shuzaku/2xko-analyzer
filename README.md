@@ -134,3 +134,4 @@ This project is provided as-is for educational and personal use.
 ## Contributing
 
 Feel free to submit issues or pull requests to improve the detection accuracy or add new features!
+# 2xko-analyzer
